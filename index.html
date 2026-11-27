@@ -40,7 +40,36 @@
 <section class="sand" id="alkalmak"><div class="wrap section"><p class="eyebrow">Részvétel</p><h2>Egyéni és csoportos forma</h2><div class="cards"><article><h3>Egyéni alkalom</h3><p>Négyszemközti beszélgetésből indul. A témához kapcsolódó szerepeket például tárgyakkal vagy jelölőkkel lehet megjeleníteni.</p></article><article><h3>Csoportos alkalom</h3><p>Saját témával érkezhetsz, vagy segítőként vehetsz részt. A segítők a csoportban egy-egy szerep megjelenítésében működhetnek közre.</p></article></div></div></section>
 <section class="wrap section split" id="gyik"><div><p class="eyebrow">Gyakori kérdések</p><h2>Az első alkalom előtt</h2></div><div class="questions"><details><summary>Jönnie kell valamelyik családtagomnak?</summary><p>Egyedül is érkezhetsz. A felállítás során a témában szereplő családtagok saját jelenléte nélkül is meg lehet jeleníteni a kapcsolatokat.</p></details><details><summary>Mi van, ha még nem tudom pontosan megfogalmazni a témámat?</summary><p>Elég egy kérdés vagy egy helyzet, amin sokat gondolkodsz. A bevezető beszélgetés során pontosítjuk, mire szeretnél figyelni.</p></details><details><summary>Mit jelent segítőként részt venni?</summary><p>Segítőként a csoport tagjaként vagy jelen. Az állítást vezető személy elmondja, hogyan kapcsolódhatsz be, ha felkérnek egy szerepre.</p></details></div></section>
 <section class="sage"><div class="wrap section split"><div><p class="eyebrow">Képzési tájékoztató</p><h2>Érdekel, hogyan épül fel egy képzés?</h2></div><div><p>Az elméleti és gyakorlati rész, az időbeosztás és a képzés lezárása képzőhelyenként eltérhet. Összegyűjtöttük, mire figyelj, amikor tanfolyamokat hasonlítasz össze.</p><a class="button outline" href="kepzes.html">A képzésekről bővebben</a></div></div></section>
-<section class="contact" id="kapcsolat"><div class="wrap"><p class="eyebrow">Kapcsolat</p><h2>Alkalmak és jelentkezés</h2><p>A helyszín, az időpontok, a részvételi díjak és az elérhetőség a véglegesítéskor kerülnek ide.</p></div></section>
+<section class="contact" id="kapcsolat" aria-labelledby="kapcsolat-cim">
+<div class="wrap contact-layout">
+  <div>
+    <p class="eyebrow">Kapcsolat</p>
+    <h2 id="kapcsolat-cim">Kérdezz az alkalmakról</h2>
+    <p>Ha az egyéni vagy csoportos alkalmak menetéről, időpontjáról vagy részvételi feltételeiről érdeklődsz, itt tudsz majd üzenetet küldeni.</p>
+  </div>
+  <form class="contact-form" method="post" aria-describedby="kuldes-allapota">
+    <p class="form-status" id="kuldes-allapota">Az üzenetküldés hamarosan elérhető lesz.</p>
+    <fieldset disabled>
+      <legend>Kapcsolatfelvételi űrlap</legend>
+      <div class="form-row">
+        <label>Név<input name="name" autocomplete="name" maxlength="100" required></label>
+        <label>E-mail-cím<input name="email" type="email" autocomplete="email" maxlength="254" required></label>
+      </div>
+      <label>Miről érdeklődsz? <span>(opcionális)</span>
+        <select name="subject">
+          <option value="">Válassz témát</option>
+          <option>Egyéni alkalom</option>
+          <option>Csoportos alkalom</option>
+          <option>Egyéb kérdés</option>
+        </select>
+      </label>
+      <label>Üzenet<textarea name="message" rows="4" maxlength="2000" aria-describedby="uzenet-segitseg" required></textarea></label>
+      <p class="form-hint" id="uzenet-segitseg">Elegendő egy rövid kérdés. Kérjük, személyes családi történetet vagy egészségügyi adatot itt ne adj meg.</p>
+      <button class="button" type="submit">Üzenet küldése</button>
+    </fieldset>
+  </form>
+</div>
+</section>
 </main>
 <footer><div class="wrap foot"><a class="brand" href="#eleje"><span class="mark" aria-hidden="true">✳</span> Családi minták</a><a href="https://unsplash.com/photos/4GvsTa3Y-5I">Fotó · Unsplash</a></div></footer>
 </body>
